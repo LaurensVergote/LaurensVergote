@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Just between us two... I'm not actually a cat.
+
 <!--
 **LaurensVergote/LaurensVergote** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
